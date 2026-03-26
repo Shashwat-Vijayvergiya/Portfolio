@@ -96,7 +96,7 @@ const Hero = () => {
               className="flex flex-wrap items-center gap-4"
             >
               <a 
-                href="https://drive.google.com/file/d/1KauXJ4I5IW7MA49sZQl0v9lqAeZ9EpaS/view?usp=sharing" 
+                href="https://drive.google.com/file/d/1JMp_KEWTciZMHgUhywPyhrkKGe-qezgQ/view?usp=sharing" 
                 target="_blank" 
                 rel="noopener noreferrer" 
                 className="group px-8 py-3.5 bg-accent text-white rounded-full font-semibold hover:shadow-lg hover:shadow-accent/25 transition-all duration-300 flex items-center gap-2"
