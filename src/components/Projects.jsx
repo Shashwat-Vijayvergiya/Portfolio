@@ -86,7 +86,12 @@ const Projects = () => {
             style={{ perspective: "1000px" }}
           >
             {/* Image Container with parallax zoom */}
-            <div className="aspect-video overflow-hidden relative rounded-t-[1.5rem]">
+            <a 
+              href={project.github} 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              className="block aspect-video overflow-hidden relative rounded-t-[1.5rem]"
+            >
               <motion.img 
                 src={project.image} 
                 alt={project.title}
@@ -96,16 +101,11 @@ const Projects = () => {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-zinc-900 via-zinc-900/40 to-transparent opacity-60 group-hover:opacity-80 transition-opacity" />
               <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                <a 
-                  href={project.github} 
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  className="p-4 bg-white/10 backdrop-blur-md rounded-full hover:bg-white/20 transition-colors border border-white/10"
-                >
+                <div className="p-4 bg-white/10 backdrop-blur-md rounded-full group-hover:bg-white/20 transition-colors border border-white/10">
                   <Github size={24} />
-                </a>
+                </div>
               </div>
-            </div>
+            </a>
 
             {/* Content */}
             <div className="p-8">
@@ -140,15 +140,6 @@ const Projects = () => {
                 ))}
               </div>
               
-              <a 
-                href={project.github}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 text-sm font-bold text-white hover:text-accent transition-colors group/link"
-              >
-                View Repository 
-                <span className="transform group-hover/link:translate-x-1 transition-transform">→</span>
-              </a>
             </div>
           </motion.div>
         ))}
